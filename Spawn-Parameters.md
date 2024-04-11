@@ -25,12 +25,12 @@ Example
 
 # Conditions
 
-## Is Air
+## Is Solid
 Only spawn in areas an entity can traverse (like underwater)
 
 
 ```
-"is_air": true
+"is_solid": true
 ```
 
 ## Weather Checks
