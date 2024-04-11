@@ -1,3 +1,34 @@
 Welcome to the Impactful_Weather wiki!
 
 Here you will find a tutorial on how to make particle packs.
+
+# Important Notes
+
+* You must put files in specific folders
+
+Particle textures go here
+
+`assets/biomeparticleweather/textures/particle`
+
+Particle jsons go here
+
+`assets/biomeparticleweather/particles/custom/`
+
+
+* A barebones minimum requirement particle looks like this.
+```
+{
+"type": "default",
+"sprite": {
+    "frames": [
+      "biomeparticleweather:somesprite"
+    ]
+  }
+}
+```
+
+* All other parameters are 100% optional and will default to values show in their respective entry.
+
+* You can omit any of the 3 axis in any parameter requiring them even empty.
+
+* You may use "all" instead to make all 3 axis use this value.
