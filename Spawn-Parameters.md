@@ -35,6 +35,8 @@ Only spawn in areas an entity can traverse (like underwater)
 
 ## Weather Checks
 
+Both default to false.
+
 * "is_raining"
 * "is_thundering"
 
