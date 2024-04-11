@@ -33,6 +33,11 @@ Only spawn in areas an entity can traverse (like underwater)
 "is_air": true
 ```
 
+## Weather Checks
+
+* "is_raining"
+* "is_thundering"
+
 ## Biomes
 
 What biomes a particle can or can't spawn in.
