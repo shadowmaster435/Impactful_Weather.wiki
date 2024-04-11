@@ -18,7 +18,7 @@ Used for the majority of parameters here.
       "cardinal_velocity": {
         "x": 0,
         "y": 0,
-        "z":0
+        "z": 0
       },
       "angular_velocity": 1
 
@@ -29,11 +29,12 @@ Used for the majority of parameters here.
 
 # Types
 
-* "initial": A Particles starting velocity does not increase or decrease on its own
+* "initial": A Particles starting velocity does not increase or decrease on its own. Defaults to 0 for each parameter not included in a particle json.
 
-* "additive": Extra velocity added per tick.
+* "additive": Extra velocity added per tick. Defaults to 0 for each parameter not included in a particle json.
 
-* "damping_forces": How fast a particle's velocity moves towards or away from zero, basically a velocity multiplier. Applies after any and all velocity changes
+* "damping_forces": How fast a particle's velocity moves towards or away from zero, basically a velocity multiplier. Applies after any and all velocity changes. While 0 is the disabled state (no longer applied) a number like 0.001 makes a velocity slow down more or less instantly.
+Defaults to 0 for each parameter not included in a particle json.
 
 * "initial_random": See section
 
@@ -44,6 +45,7 @@ Used for the majority of parameters here.
 
 The range in block distance in which a particle can spawn around the player.
 Like the normal initial velocities it does not increase or decrease by itself.
+Defaults to 0 for each parameter not included in a particle json.
 
 Example
 ```
