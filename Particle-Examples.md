@@ -22,7 +22,7 @@
   },
   "spawn_parameters": {
     "spawn_conditions": {
-      "is_air": true,
+      "is_solid": true,
       "biome": {
         "is": [
           "minecraft:plains"
@@ -201,7 +201,7 @@
     ]
   },
   "spawn_conditions": {
-    "is_air": true,
+    "is_solid": true,
     "biome": {
       "is": [
         "minecraft:desert"
