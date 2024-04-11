@@ -117,3 +117,97 @@
   }
 }
 ```
+
+# Downward Accelerator
+```
+{
+  "type": "default",
+  "particle_parameters": {
+    "max_age": 100,
+    "amount": 1
+  },
+  "sprite": {
+    "frames": [
+      "biomeparticleweather:atexture"
+    ]
+  },
+  "accelerations": {
+    "additive": {
+      "cardinal_velocity": {
+        "y": -0.05
+      }
+    }
+  }
+}
+```
+# Upward Spiral
+```
+{
+  "type": "default",
+  "particle_parameters": {
+    "max_age": 100,
+    "amount": 1
+  },
+  "sprite": {
+    "frames": [
+      "biomeparticleweather:atexture"
+    ]
+  },
+  "accelerations": {
+    "initial": {
+      "cardinal_velocity": {
+        "y": -0.05
+      }
+    },
+    "trig": {
+      "sine": {
+        "speed": {
+          "x": 0.5,
+          "y": 0,
+          "z": 0
+        },
+        "amplitude": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "cosine": {
+        "speed": {
+          "x": 0,
+          "y": 0,
+          "z": 0.5
+        },
+        "amplitude": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        }
+      }
+    }
+  }
+}
+```
+# Only Spawns In Deserts
+```
+{
+  "type": "default",
+  "particle_parameters": {
+    "max_age": 100
+  },
+  "sprite": {
+    "frames": [
+      "biomeparticleweather:atexture"
+    ]
+  },
+  "spawn_conditions": {
+    "is_air": true,
+    "biome": {
+      "is": [
+        "minecraft:desert"
+      ]
+    }
+  }
+}
+```
+
