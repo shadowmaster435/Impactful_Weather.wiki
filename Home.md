@@ -8,11 +8,11 @@ Here you will find a tutorial on how to make particle packs.
 
 Particle textures go here
 
-`assets/biomeparticleweather/textures/particle`
+```assets/biomeparticleweather/textures/particle```
 
 Particle jsons go here
 
-`assets/biomeparticleweather/particles/custom/`
+```assets/biomeparticleweather/particles/custom/```
 
 
 * A barebones minimum requirement particle looks like this.
