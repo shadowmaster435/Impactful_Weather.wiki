@@ -40,6 +40,70 @@ Used for the majority of parameters here.
 * "trig": See section
 
 
+# Initial Random
+
+The range in block distance in which a particle can spawn around the player.
+Like the normal initial velocities it does not increase or decrease by itself.
+
+Example
+```
+"initial_random": {
+      "cardinal_velocity": {
+        "min": {
+          "x": -0.5,
+          "y": -0.5,
+          "z": -0.5
+        },
+        "max": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5
+        }
+      },
+      "angular_velocity": {
+        "min": -50,
+        "max": 20
+      }
+    }
+```
+
+# Trigonometry
+
+Useful for making wave like or circular motions.
+
+Example
+```
+"trig": {
+      "sine": {
+        "speed": {
+          "x": 0.5,
+          "y": 0.0,
+          "z": 0
+        },
+        "amplitude": {
+          "x": 1.0,
+          "y": 0.0,
+          "z": 0
+        }
+      },
+      "cosine": {
+        "speed": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.5
+        },
+        "amplitude": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.0
+        }
+      }
+    }
+```
+
+
+
+
 
 
 
