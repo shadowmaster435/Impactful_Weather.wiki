@@ -6,6 +6,8 @@ An example pack can be found [here](https://github.com/shadowmaster435/Impactful
 
 # Important Notes
 
+* Sprite resolutions must be the same for each sprite in a particle
+
 * You must put files in specific folders
 
 Particle textures go here
