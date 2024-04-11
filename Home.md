@@ -1,5 +1,3 @@
-Welcome to the Impactful_Weather wiki!
-
 Here you will find a tutorial on how to make particle packs.
 
 An example pack can be found [here](https://github.com/shadowmaster435/Impactful_Weather/tree/rewrite/src/main/resources/example_resource_pack)
