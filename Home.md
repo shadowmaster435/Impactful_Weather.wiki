@@ -31,6 +31,6 @@ Particle jsons go here
 
 * All other parameters are 100% optional and will default to values show in their respective entry.
 
-* You can omit any of the 3 axis in any parameter requiring them even empty.
+* You can omit any of the 3 axis in any parameter requiring them, even working if left empty.
 
 * You may use "all" instead to make all 3 axis use this value.
