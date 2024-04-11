@@ -43,7 +43,7 @@ Defaults to 0 for each parameter not included in a particle json.
 
 # Initial Random
 
-The range in block distance in which a particle can spawn around the player.
+The range of velocities a particle can be randomly assigned on spawn.
 Like the normal initial velocities it does not increase or decrease by itself.
 Defaults to 0 for each parameter not included in a particle json.
 
