@@ -28,7 +28,7 @@ Used for the majority of parameters here.
 
 
 # Types
-
+## Basic
 * "initial": A Particles starting velocity does not increase or decrease on its own. Defaults to 0 for each parameter not included in a particle json.
 
 * "additive": Extra velocity added per tick. Defaults to 0 for each parameter not included in a particle json.
@@ -41,7 +41,8 @@ Defaults to 0 for each parameter not included in a particle json.
 * "trig": See section
 
 
-# Initial Random
+
+## Initial Random
 
 The range of velocities a particle can be randomly assigned on spawn.
 Like the normal initial velocities it does not increase or decrease by itself.
@@ -69,7 +70,7 @@ Example
     }
 ```
 
-# Trigonometry
+## Trigonometry
 
 Useful for making wave like or circular motions.
 
