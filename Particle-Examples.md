@@ -72,7 +72,7 @@
         "max": 20
       }
     },
-    "initial": {
+    "constant": {
       "cardinal_velocity": {
         "x": -0.1,
         "y": -0.05,
