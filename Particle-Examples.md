@@ -154,7 +154,7 @@
     ]
   },
   "accelerations": {
-    "initial": {
+    "constant": {
       "cardinal_velocity": {
         "y": -0.05
       }
