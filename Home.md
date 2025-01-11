@@ -3,6 +3,7 @@ Here you will find a tutorial on how to make particle packs.
 An example pack can be found [here](https://github.com/shadowmaster435/Impactful_Weather/tree/rewrite/src/main/resources/example_resource_pack)
 
 # Important Notes
+* If using the particlepacks mod replace any instance of "biomeparticleweather" with "particlepacks"
 
 * Sprite resolutions must be the same for each sprite in a particle
 
@@ -15,7 +16,6 @@ Particle textures go here
 Particle jsons go here
 
 ```assets/biomeparticleweather/particles/custom/```
-
 
 * A barebones minimum requirement particle looks like this.
 ```
