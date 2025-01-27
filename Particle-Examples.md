@@ -9,7 +9,8 @@
     "max_age": 100,
     "horizontal_size": 0.1,
     "vertical_size": 0.025,
-    "amount": 1
+    "amount": 1,
+    "scale": 0.5
   },
   "sprite": {
     "frame_time": 4,
