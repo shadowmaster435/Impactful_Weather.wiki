@@ -22,7 +22,8 @@
     "max_age": 100,
     "horizontal_size": 0.1,
     "vertical_size": 0.025,
-    "amount": 4
+    "amount": 4,
+    "scale: 0.5
 }
 ```
 
